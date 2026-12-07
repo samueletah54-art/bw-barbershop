@@ -136,9 +136,14 @@ body::after { content: ""; position: fixed; inset: 0; z-index: var(--z-modal); p
 .g1 { grid-column: 1 / 6; grid-row: 1 / 6; }
 .g2 { grid-column: 6 / 13; grid-row: 1 / 4; }
 .g3 { grid-column: 6 / 9; grid-row: 4 / 6; }
-.g4 { grid-column: 9 / 11; grid-row: 4 / 6; }
-.g5 { grid-column: 11 / 13; grid-row: 4 / 6; }
-.g5 img { object-position: 36% 50%; }
+.g4 { grid-column: 9 / 13; grid-row: 4 / 6; }
+/* the three finished cuts sit side by side in their own band */
+.g5 { grid-column: 1 / 5; grid-row: 6 / 9; }
+.g6 { grid-column: 5 / 9; grid-row: 6 / 9; }
+.g7 { grid-column: 9 / 13; grid-row: 6 / 9; }
+.g5 img { object-position: 38% 50%; }
+.g6 img { object-position: 38% 40%; }
+.g7 img { object-position: 42% 40%; }
 .lightbox { width: min(92vw, 880px); max-height: 92svh; padding: 0; border: 0; background: var(--color-paper); color: var(--color-ink); }
 .lightbox::backdrop { background: var(--color-hero-shade); }
 .lightbox img { width: 100%; max-height: 82svh; object-fit: contain; background: var(--color-paper); }
@@ -248,6 +253,8 @@ html.lenis, html.lenis body { height: auto; }
   .g3 { grid-column: 2 / 3; grid-row: 2 / 3; }
   .g4 { grid-column: 1 / 2; grid-row: 3 / 4; }
   .g5 { grid-column: 2 / 3; grid-row: 3 / 4; }
+  .g6 { grid-column: 1 / 2; grid-row: 4 / 6; }
+  .g7 { grid-column: 2 / 3; grid-row: 4 / 6; }
   .foot-grid { grid-template-columns: minmax(0, 1fr); padding-bottom: var(--s7); }
   .foot-credit { text-align: left; }
   .footer { padding-bottom: 72px; }
