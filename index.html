@@ -322,8 +322,32 @@
             <span class="bw"><picture><source type="image/avif" srcset="images/barber-at-work-400.avif 400w" sizes="(min-width: 1024px) 200px, 50vw"><source type="image/webp" srcset="images/barber-at-work-400.webp 400w" sizes="(min-width: 1024px) 200px, 50vw"><img src="images/barber-at-work-400.jpg" width="400" height="710" loading="lazy" decoding="async" alt=""></picture></span>
             <span class="colour" aria-hidden="true"><picture><source type="image/avif" srcset="images/barber-at-work-400.avif 400w" sizes="(min-width: 1024px) 200px, 50vw"><source type="image/webp" srcset="images/barber-at-work-400.webp 400w" sizes="(min-width: 1024px) 200px, 50vw"><img src="images/barber-at-work-400.jpg" width="400" height="710" loading="lazy" decoding="async" alt=""></picture></span>
           </button>
-          <!-- TODO(owner): 6 to 10 close-ups of finished cuts (side and back), the shop front with its sign, a portrait of Jackson. Daylight, camera in photo mode, not video. -->
+          <button class="shot g6 shot-wipe" type="button" data-full="images/flame-720.jpg" data-alt="Le barbier flambe la bombe de laque pour un effet de flamme au-dessus de la tête d’un client assis, concentré sur son téléphone" aria-label="Agrandir la photo : la flamme" style="--pos:50% 60%">
+            <span class="bw"><picture><source type="image/avif" srcset="images/flame-480.avif 480w, images/flame-720.avif 720w" sizes="(min-width: 1024px) 320px, 50vw"><source type="image/webp" srcset="images/flame-480.webp 480w, images/flame-720.webp 720w" sizes="(min-width: 1024px) 320px, 50vw"><img src="images/flame-720.jpg" width="720" height="960" loading="lazy" decoding="async" alt=""></picture></span>
+            <span class="colour" aria-hidden="true"><picture><source type="image/avif" srcset="images/flame-480.avif 480w, images/flame-720.avif 720w" sizes="(min-width: 1024px) 320px, 50vw"><source type="image/webp" srcset="images/flame-480.webp 480w, images/flame-720.webp 720w" sizes="(min-width: 1024px) 320px, 50vw"><img src="images/flame-720.jpg" width="720" height="960" loading="lazy" decoding="async" alt=""></picture></span>
+          </button>
+          <button class="shot g7 shot-wipe" type="button" data-full="images/cut-profile-720.jpg" data-alt="Dégradé net vu de profil, ligne de contour marquée sur la tempe" aria-label="Agrandir la photo : le dégradé de profil" style="--pos:50% 30%">
+            <span class="bw"><picture><source type="image/avif" srcset="images/cut-profile-480.avif 480w, images/cut-profile-720.avif 720w" sizes="(min-width: 1024px) 420px, 50vw"><source type="image/webp" srcset="images/cut-profile-480.webp 480w, images/cut-profile-720.webp 720w" sizes="(min-width: 1024px) 420px, 50vw"><img src="images/cut-profile-720.jpg" width="720" height="960" loading="lazy" decoding="async" alt=""></picture></span>
+            <span class="colour" aria-hidden="true"><picture><source type="image/avif" srcset="images/cut-profile-480.avif 480w, images/cut-profile-720.avif 720w" sizes="(min-width: 1024px) 420px, 50vw"><source type="image/webp" srcset="images/cut-profile-480.webp 480w, images/cut-profile-720.webp 720w" sizes="(min-width: 1024px) 420px, 50vw"><img src="images/cut-profile-720.jpg" width="720" height="960" loading="lazy" decoding="async" alt=""></picture></span>
+          </button>
+          <button class="shot g8 shot-wipe" type="button" data-full="images/chair-side-720.jpg" data-alt="Un client de profil dans le fauteuil, cape noire, devant le miroir et le comptoir" aria-label="Agrandir la photo : au fauteuil" style="--pos:50% 25%">
+            <span class="bw"><picture><source type="image/avif" srcset="images/chair-side-480.avif 480w, images/chair-side-720.avif 720w" sizes="(min-width: 1024px) 300px, 50vw"><source type="image/webp" srcset="images/chair-side-480.webp 480w, images/chair-side-720.webp 720w" sizes="(min-width: 1024px) 300px, 50vw"><img src="images/chair-side-720.jpg" width="720" height="960" loading="lazy" decoding="async" alt=""></picture></span>
+            <span class="colour" aria-hidden="true"><picture><source type="image/avif" srcset="images/chair-side-480.avif 480w, images/chair-side-720.avif 720w" sizes="(min-width: 1024px) 300px, 50vw"><source type="image/webp" srcset="images/chair-side-480.webp 480w, images/chair-side-720.webp 720w" sizes="(min-width: 1024px) 300px, 50vw"><img src="images/chair-side-720.jpg" width="720" height="960" loading="lazy" decoding="async" alt=""></picture></span>
+          </button>
+          <!-- TODO(owner): a few more close-ups of finished cuts (back), the shop front with its sign, a portrait of Jackson. Daylight, camera in photo mode, not video. -->
           <div class="shot g5 shot-wipe"><p><span lang="fr">Les coupes terminées arrivent ici, dès les premières semaines d’ouverture.</span><span lang="en">Finished cuts will appear here in the first weeks after opening.</span></p></div>
+        </div>
+        <div class="reel" data-reveal>
+          <div class="reel-frame">
+            <video id="reel" controls playsinline preload="none" poster="images/reel-poster.jpg" width="540" height="888" aria-label="Vidéo du salon / Shop video">
+              <source src="video/bw-reel.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="reel-text">
+            <h3 class="reel-title"><span lang="fr">Une coupe,<br>en 25 secondes.</span><span lang="en">One cut,<br>in 25 seconds.</span></h3>
+            <p class="sec-lead"><span lang="fr">Le fauteuil, la tondeuse, le miroir. Appuyez sur lecture pour voir le salon en mouvement.</span><span lang="en">The chair, the clippers, the mirror. Press play to see the shop in motion.</span></p>
+            <a class="btn btn-gold" href="#reserver" data-book><span lang="fr">Réserver ma coupe</span><span lang="en">Book my cut</span></a>
+          </div>
         </div>
       </div>
     </section>
