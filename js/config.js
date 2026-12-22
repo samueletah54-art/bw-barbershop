@@ -13,6 +13,9 @@ window.BW_CONFIG = {
   PHONE_E164: '+237690868831',
   PHONE_LOCAL: '690 86 88 31',
   WHATSAPP: '237690868831',
+  // The link the shop's QR code opens. /book redirects to the booking form (vercel.json).
+  // Change it here, then run: npm run qr   (rebuilds images/qr.svg and images/qr.png)
+  QR_URL: 'https://bw-barbershop.vercel.app/book',   // TODO(deploy): final domain
   OPENING_DATE: '2026-11-16',          // Monday 16 November 2026, first day
   TZ_OFFSET_MIN: 60,                   // Cameroon is UTC+1, no daylight saving
 
@@ -22,11 +25,16 @@ window.BW_CONFIG = {
     // false = the public site says only "from 9:00" and never claims "closed".
     // Set to true once close + days below are confirmed: the site then shows the full
     // hours and the live "Ouvert aujourd'hui · 9h–19h" / "Fermé" status.
-    confirmed: false,                  // TODO(owner)
+    confirmed: true,                   // Mon–Sat 9:00–19:00, confirmed by the owner on 22 Nov 2026. TODO(owner): confirm Sunday is closed
     open: '09:00',
     close: '19:00',                    // TODO(owner): confirm closing time
     days: [1, 2, 3, 4, 5, 6],          // TODO(owner): confirm days. 1 = Monday … 7 = Sunday
   },
+
+  // Black Friday offer: percent off every service, from `from` to `to` (inclusive, Cameroon time).
+  // Before `from` the site only announces it; between the dates it shows old and new prices;
+  // after `to` it disappears by itself. Set PROMO to null to remove it.
+  PROMO: { from: '2026-11-27', to: '2026-11-29', percent: 10 },
 
   // Social pages. Empty = the link is hidden. TODO(owner): add the real URLs.
   SOCIAL: { instagram: '', facebook: '' },   // e.g. 'https://www.instagram.com/…'
